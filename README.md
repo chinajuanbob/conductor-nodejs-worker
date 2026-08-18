@@ -1,3 +1,5 @@
+
+
 # conductor-nodejs-worker
 
 a simple lib for worker of Netflix conductor
@@ -8,4 +10,4 @@ npm install conductor-nodejs-worker
 
 # example
 
-see `example.js`
+see `example.js` (or run it with `npm test`)
